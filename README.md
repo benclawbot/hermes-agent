@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Hermes Agent" width="100%">
+  <img src="assets/project-house-hero.webp" alt="Hermes Agent" width="100%">
 </p>
 
 # Hermes Agent ☤
